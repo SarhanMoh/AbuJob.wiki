@@ -4,7 +4,7 @@
  <br/>
 # About the association <br/>
 * The association was established and named Good Neighbors. <br/>
-* The association established to improve the connection between the people that lives in the East and the West of the city of Jerusalem.
+* The association established to improve the connection between the people that lives in the East and the West of the city of Jerusalem specially Thori (טורי) neighborhood . 
 <br/>
 
 # Association's activities: <br/>
