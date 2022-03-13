@@ -1,0 +1,13 @@
+<h1> Functional requirements: </h1> <br/>
+1- the system (app) works only on android 11 and above, or iOS 14 and more.<br/>
+2- the system provides information about each business .<br/>
+3- the system provides a rate for all the business.<br/>
+4- the system provides support for users .<br/>
+5- the system supports Arabic & English and Hebrew language.
+<br/>
+<br/>
+<h1> Non- functional requirements: </h1> <br/>
+1- up to 5 clicks to find the wanted business. <br/>
+2- 8 seconds to log in. <br/>
+3- the system supports 500 Client at a time. 
+
