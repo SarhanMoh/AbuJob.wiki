@@ -26,7 +26,20 @@
 
 <br/>
 
-## 2- Risk Management : <br/>
+## 2- Architecture Diagrams:
+
+![Architecture Digrams](https://user-images.githubusercontent.com/77897714/159183691-6136fa89-dae0-4a27-af1f-52ed9b3fe97f.jpeg)
+
+<br/>
+
+## 3- Class Diagrams
+
+![UML DIGRAM(1)](https://user-images.githubusercontent.com/77897714/159183660-5bcdf28d-e25f-411e-bcc7-c956441f7b5b.jpeg)
+
+<br/>
+
+
+## 4- Risk Management : <br/>
  <table>
   <tr>
     <th>Priority </th>
