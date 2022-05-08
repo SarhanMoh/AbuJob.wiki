@@ -146,6 +146,6 @@
 <td>Enter The Wanted Language:<br> English</td>
 <td> The Language has been changed To Arabic </td>
 <td> Change Language Wasn't Completed Successfully</td>
-<td>Pass</td>
+<td>Fail</td>
 </tr>
 </table>
