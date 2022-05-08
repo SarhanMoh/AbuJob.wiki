@@ -70,7 +70,7 @@
 <td>Pass</td>
 </tr>
 <tr>
-<td>6- Check User Register Functionality </td>
+<td>7- Check User Register Functionality </td>
 <td>Check Response On Entering Valid First Name, Last Name, Password, Home Address & Phone Number But Entering An Existing Email.</td>
 <td>Abu Jobs Application Must Be Installed </td>
 <td>1- Launch Application. <br> 2- Press On Sign Up Button In The Entry Page. <br> 3- Enter First Name. <br> 4- Enter Last Name. <br> 5-Enter Password. <br> 6- Enter Email. <br> 7- Enter Home Address. <br> 8- Enter Phone Number. </td>
