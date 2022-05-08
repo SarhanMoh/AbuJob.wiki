@@ -109,5 +109,43 @@
 <td>Pass</td>
 </tr>
 
+<td>11- Forget Password Function  </td>
+<td>Ckeck if Forget Password Button works correctly. </td>
+<td>Abu Jobs Application Must Be Installed & Already Have An Account</td>
+<td>1- Launch Application. <br> 2-Press On Login Button In The Entry Page. <br> 3-Click Forget Password Button. <br> 4- Enter Email. <br> 5-Check Your Email For Resetting Password Mail. <br> 6-Reset Your New Password And Try To Log In Again. </td>
+<td>Enter Email: <br>sandy@hotmail.com <br>(After Checking Your Mails To Reset New Password) <br>Enter New Password: <br>San123 </td>
+<td> Your password has been changed </td>
+<td> Change Password Was Completed Successfully</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>12- Forget Password Function  </td>
+<td>Ckeck if Forget Password Button works correctly. </td>
+<td>Abu Jobs Application Must Be Installed & Already Have An Account</td>
+<td>1- Launch Application. <br> 2-Press On Login Button In The Entry Page. <br> 3-Click Forget Password Button. <br> 4- Enter Email. <br> 5-Check Your Email For Resetting Password Mail. <br> 6-Reset Your New Password And Try To Log In Again. </td>
+<td>Enter Email: <br>sandy@.. <br>(Email was not Found Please Enter A valid Email)</td>
+<td> Your password hasn't been changed </td>
+<td> Change Password Wasn't Completed Successfully</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>13- Language Change </td>
+<td>Ckeck if Language Button works correctly. </td>
+<td>Abu Jobs Application Must Be Installed</td>
+<td>1- Launch Application. <br> 2-Press On Enter as Guest. <br>(The first page will open) <br> 3-Enter Language Button.</td>
+<td>Enter The Wanted Language:<br> Arabic</td>
+<td> The Language has been changed To Arabic </td>
+<td> Change Language Was Completed Successfully</td>
+<td>Pass</td>
+</tr>
 
+<td>14- Language Change </td>
+<td>Ckeck if Language Button works correctly. </td>
+<td>Abu Jobs Application Must Be Installed</td>
+<td>1- Launch Application. <br> 2-Press On Enter as Guest. <br>(The first page will open) <br> 3-Enter Language Button.</td>
+<td>Enter The Wanted Language:<br> English</td>
+<td> The Language has been changed To Arabic </td>
+<td> Change Language Wasn't Completed Successfully</td>
+<td>Pass</td>
+</tr>
 </table>
