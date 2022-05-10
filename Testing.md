@@ -133,9 +133,9 @@
 <td>Ckeck if Language Button works correctly. </td>
 <td>Abu Jobs Application Must Be Installed</td>
 <td>1- Launch Application. <br> 2-Press On Enter as Guest. <br>(The first page will open) <br> 3-Enter Language Button.</td>
-<td>Enter The Wanted Language:<br> Arabic</td>
-<td> The Language has been changed To Arabic </td>
-<td> Change Language Was Completed Successfully</td>
+<td>Choose The Wanted Language:<br> Arabic</td>
+<td>The Language has been changed To Arabic </td>
+<td>Change Language Was Completed Successfully</td>
 <td>Pass</td>
 </tr>
 
@@ -143,9 +143,29 @@
 <td>Ckeck if Language Button works correctly. </td>
 <td>Abu Jobs Application Must Be Installed</td>
 <td>1- Launch Application. <br> 2-Press On Enter as Guest. <br>(The first page will open) <br> 3-Enter Language Button.</td>
-<td>Enter The Wanted Language:<br> English</td>
-<td> The Language has been changed To Arabic </td>
-<td> Change Language Wasn't Completed Successfully</td>
-<td>Fail</td>
+<td>Choose The Wanted Language:<br> English</td>
+<td>The Language has been changed To English</td>
+<td>Change Language Was Completed Successfully</td>
+<td>Pass</td>
 </tr>
+<tr>
+    <td>15- Check Login Functionality (Admin) </td>
+    <td>Check Response On Entering Valid E-mail Address & Password </td>
+    <td>Abu Jobs Application Must Be Installed & Already Have An Admin Account </td>
+    <td>1- Launch Application. <br> 2- Press On Login As Guest Button In The Entry Page. <br> 3- Press On The 3 Lines In The Right Corner Of The Page. <br> 4- Press On The Admin Log In Option. <br> 5- Enter E-mail. <br> 6- Enter Password <br> 7- Press Login Button </td>
+    <td>E-mail Address : admin.1@hotmail.com <br> Password : <br> M123456789</td>
+    <td>Login Must Be Successful</td>
+    <td>Login Successful</td>
+    <td>Pass</td>
+  </tr>
+<tr>
+    <td>16- Check Login Functionality (Admin) </td>
+    <td>Check Response On Entering Valid E-mail Address & Wrong Password </td>
+    <td>Abu Jobs Application Must Be Installed & Already Have An Account </td>
+    <td>1- Launch Application. <br> 2- Press On Login As Guest Button In The Entry Page. <br> 3- Press On The 3 Lines In The Right Corner Of The Page. <br> 4- Press On The Admin Log In Option. <br> 5- Enter E-mail. <br> 6- Enter Password <br> 7- Press Login Button </td>
+    <td>E-mail Address : admin.1@hotmail.com <br> Password : <br> M1234567890</td>
+    <td>The Login Process Was Not Completed Successfully <br> (Incorrect E-mail Or Password) </td>
+    <td>Login Was Not Completed Successfully </td>
+    <td>Pass</td>
+  </tr>
 </table>
