@@ -168,4 +168,23 @@
     <td>Login Was Not Completed Successfully </td>
     <td>Pass</td>
   </tr>
+<tr>
+    <td>17- Rate Function </td>
+    <td>Check Response On Entering Valid E-mail Address & Password</td>
+    <td>Abu Jobs Application Must Be Installed & Already Have An Account </td>
+    <td>1- Launch Application. <br> 2- Enter E-mail.<br> 3- Enter Password  <br> 4- Press Login Button. <br> 5- Choose the user that you want to rate. <br> 6- rate the user.<br></td>
+    <td>E-mail Address : mohamad@hotmail.com <br> Password : <br> M1234567890</td>
+    <td>The Login Process Was Completed Successfully</td>
+    <td>Rating Was Completed Successfully </td>
+    <td>Pass</td>
+  </tr>
+<td>18- Rate Function </td>
+    <td>Check Response On Entering Valid E-mail Address & Password</td>
+    <td>Abu Jobs Application Must Be Installed & Already Have An Account </td>
+    <td>1- Launch Application. <br> 2- Enter E-mail.<br> 3- Enter Password  <br> 4- Press Login Button. <br> 5- Choose the user that you want to rate. <br> 6- rate the user.<br></td>
+    <td>E-mail Address : mohamad@hot.com <br> Password : <br> M1234567890</td>
+    <td>The Login Process Was not Completed Successfully</td>
+    <td>Rating Was not Completed Successfully </td>
+    <td>Pass</td>
+  </tr>
 </table>
