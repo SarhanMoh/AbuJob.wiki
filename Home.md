@@ -3,6 +3,8 @@
 ![39920083_709729392713630_4447449041713758208_n](https://user-images.githubusercontent.com/77897714/158077289-40e712c5-15cf-4fe2-b211-7076e02ef599.jpg)
  <br/>
 # Download The App:
+## In Order To See Our App You Need To Follow The Upcoming Steps : 
+### 1- Download The Expo Go App From The App Store Or Play Store.
 <url>https://expo.io/@mohammad_sarhan/AbuJob 
 <br/>
 
