@@ -8,9 +8,8 @@
 2. Open The Expo Go App And Then Login Into The App Using The Following Username , Password : 
 3. Username : TestAboJob , Password : Test-test2022
 4. The App Will Be Shown In The List .
-5. If The App Is Not Appearing You Can Scan The QR  
+5. If The App Is Not Appearing You Can Scan The QR Or Follow The Link .
 Enjoy Our App Thank You . 
-
 
 <url>https://expo.io/@mohammad_sarhan/AbuJob 
 <br/>
